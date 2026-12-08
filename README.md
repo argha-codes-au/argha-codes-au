@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Argha Nag 👋
 
-<!--
-**argha-codes-au/argha-codes-au** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at RMIT University, Melbourne, Australia.
 
-Here are some ideas to get you started:
+💻 Aspiring Full-Stack Developer interested in building practical and meaningful software solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+
+- 🎓 Studying Bachelor of Software Engineering (Professional) at RMIT.
+- 💡 Interested in Full-Stack and Backend Development.
+- 🌱 Currently learning C++, JavaScript and modern web development.
+- 🎯 Working towards becoming an industry-ready Software Engineer.
+- 🔍 Actively preparing for Software Engineering internship opportunities.
+
+## 🛠️ Technologies & Skills
+
+**Programming:** Java, C++, SQL
+
+**Web Development:** HTML, CSS, JavaScript (learning)
+
+**Tools:** Git, GitHub, VS Code
+
+## 📌 Current Goals
+
+- Build practical full-stack applications.
+- Improve Data Structures and Algorithms.
+- Learn React and Spring Boot.
+- Develop real-world software engineering skills.
+
+## 🤝 Let's Connect
+
+- GitHub: https://github.com/argha-codes-au
+- LinkedIn: 
+
+---
+
+*Learning, building and improving one project at a time.*
